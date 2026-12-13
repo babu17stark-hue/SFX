@@ -12,7 +12,7 @@ from fastapi.responses import FileResponse
 
 import sfx_core
 
-app = FastAPI(title="sfx-library")
+app = FastAPI(title="SFX")
 _catalog: list[dict] | None = None
 
 

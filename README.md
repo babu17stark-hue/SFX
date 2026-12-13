@@ -31,20 +31,8 @@ Add more anytime: drop files in a source folder → re-run the builder → commi
 
 ## Publish to GitHub (private)
 
-GitHub CLI isn't installed on this machine yet:
-
-```powershell
-winget install --id GitHub.cli
-gh auth login
-cd C:\Users\SSD\sfx-mcp
-git init -b main
-git add -A
-git commit -m "SFX library + MCP/API"
-gh repo create sfx-library --private --source=. --remote=origin --push
-```
-
-Or without `gh`: create a private repo `sfx-library` on github.com, then
-`git remote add origin https://github.com/<you>/sfx-library.git && git push -u origin main`.
+Already pushed to **https://github.com/babu17stark-hue/SFX** (private, branch `main`, commit `844a13b`).
+To publish updates: `git add -A; git commit -m "..."; git push` from this folder.
 
 > ⚠️ License: the UR.FASTEDITOR / downloaded packs are **not** yours to redistribute.
 > Keep the repo **private** (as planned). Only publish publicly the packs whose
@@ -73,8 +61,8 @@ Add to `~/.config/opencode/opencode.jsonc`:
 
 Tools: `search_sfx(query, category, limit)`, `list_categories()`,
 `get_sfx_info(id)`, `download_sfx(id, dest_dir)` → returns `local_path`.
-On another machine: clone `sfx-library`, set env instead of source roots —
-`SFX_GITHUB_OWNER`, `SFX_GITHUB_REPO=sfx-library`, `SFX_GITHUB_TOKEN` (fine-grained, Contents:read).
+On another machine: clone `SFX`, set env instead of source roots —
+`SFX_GITHUB_OWNER=babu17stark-hue`, `SFX_GITHUB_REPO=SFX`, `SFX_GITHUB_TOKEN` (fine-grained, Contents:read).
 Downloads then come from GitHub into `~/.cache/sfx-mcp` on first use.
 
 ## Use the HTTP API

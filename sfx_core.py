@@ -121,7 +121,7 @@ def _download_from_github(entry: dict, dest: Path) -> Path:
     if not owner or not repo:
         raise FileNotFoundError(
             "SFX file not local and SFX_GITHUB_OWNER/SFX_GITHUB_REPO not set. "
-            "Clone the sfx-library repo next to sfx-mcp, set SFX_SOURCE_ROOTS, or set the GitHub env vars."
+            "Clone the SFX repo next to sfx-mcp, set SFX_SOURCE_ROOTS, or set the GitHub env vars."
         )
     branch = os.getenv("SFX_GITHUB_BRANCH", "main")
     repo_path = entry["repo_path"]
