@@ -1,0 +1,6 @@
+# Excluded from catalog (too large / low value) - skipped by build_catalog.py, sources on disk untouched.
+# 2026-12-14 size trim to keep total < 1 GB:
+d47bc7affa98d5bb9562cf0966be989849b1c4e87b76dc33b3c67e2a4876dcba  # 62.6MB Phil Michalski - Sci Fi Ambiance Motion in Space Distant High Bleep.wav
+621b9d6af4beeaab1293197074e769c46dd5c813fbbc7e4e741ffaa6e7fc46f8  # 39.8MB Sound effect - in anime world.wav
+982a570343a772a9b82fd5a98df4edd3ea48785b23aebac2631617f1113a7709  # 10.5MB TheShopCollection_convenience_store_drinks_fridge_drone_2.wav
+222545244c0eed4bb924a3616d1103156d942776681634698f7fa3b11fe99b9d  # 9.2MB TheShopCollection_convenience_store_drinks_fridge_drone.wav

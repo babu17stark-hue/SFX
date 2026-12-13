@@ -112,9 +112,18 @@ def main() -> int:
         for m in json.loads(prov_path.read_text(encoding="utf-8")):
             prov_tags[m["id"]] = [str(t).lower() for t in m.get("tags", [])]
 
+    # excluded shas (large/low-value trims) - see scripts/excluded-sha256.txt
+    excluded_sha: set[str] = set()
+    excl_path = Path(__file__).resolve().parent / "excluded-sha256.txt"
+    if excl_path.exists():
+        for line in excl_path.read_text(encoding="utf-8").splitlines():
+            tok = line.split()[0].lower() if line.split() else ""
+            if tok and not line.lstrip().startswith("#") and len(tok) == 64:
+                excluded_sha.add(tok)
+
     seen_sha: set[str] = set()
     seen_id: set[str] = set()
-    entries, skipped_dup, skipped_big, total_bytes = [], 0, 0, 0
+    entries, skipped_dup, skipped_big, skipped_excl, total_bytes = [], 0, 0, 0, 0
     for root, source_name, license_note in sources:
         if not root.exists():
             print(f"SKIP missing source: {root}")
@@ -128,6 +137,9 @@ def main() -> int:
                 print(f"SKIP >100MB (GitHub limit): {p}")
                 continue
             digest = sha256_of(p)
+            if digest in excluded_sha:
+                skipped_excl += 1
+                continue
             if digest in seen_sha:
                 skipped_dup += 1
                 continue
@@ -143,9 +155,13 @@ def main() -> int:
                 sid = f"{base}-{n}"
                 n += 1
             seen_id.add(sid)
-            repo_path = f"sfx/{category}/{sid}{p.suffix.lower()}"
-            if args.copy:
-                place(p, ROOT / repo_path)
+            if source_name == "lotsofsounds-cc0":
+                # single canonical copy lives in imports/ (avoid duplicating into sfx/)
+                repo_path = f"imports/lotsofsounds-cc0/{p.name}"
+            else:
+                repo_path = f"sfx/{category}/{sid}{p.suffix.lower()}"
+                if args.copy:
+                    place(p, ROOT / repo_path)
             entry = {
                 "id": sid,
                 "filename": p.name,
@@ -163,9 +179,20 @@ def main() -> int:
             entries.append(entry)
             total_bytes += size
 
+    # prune orphan audio under sfx/ (leftovers from recategorization / exclusions)
+    keep_paths = {e["repo_path"] for e in entries}
+    pruned = pruned_bytes = 0
+    sfx_root = ROOT / "sfx"
+    if sfx_root.exists():
+        for p in sorted(sfx_root.rglob("*")):
+            if p.is_file() and p.suffix.lower() in AUDIO_EXTS and str(p.relative_to(ROOT)).replace("\\", "/") not in keep_paths:
+                pruned_bytes += p.stat().st_size
+                p.unlink()
+                pruned += 1
+
     out = Path(args.output)
     out.write_text(json.dumps({"version": 1, "count": len(entries), "sfx": entries}, indent=1), encoding="utf-8")
-    print(f"Wrote {out}  entries={len(entries)}  unique_MB={total_bytes/1e6:.1f}  dup_skipped={skipped_dup}  >100MB_skipped={skipped_big}")
+    print(f"Wrote {out}  entries={len(entries)}  unique_MB={total_bytes/1e6:.1f}  dup_skipped={skipped_dup}  >100MB_skipped={skipped_big}  excluded={skipped_excl}  pruned_orphans={pruned} ({pruned_bytes/1e6:.1f}MB)")
     cats: dict[str, int] = {}
     for e in entries:
         cats[e["category"]] = cats.get(e["category"], 0) + 1

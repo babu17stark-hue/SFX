@@ -1,6 +1,6 @@
 {
  "version": 1,
- "count": 1873,
+ "count": 1869,
  "sfx": [
   {
    "id": "desktop-sfx-1-camera-click",
@@ -3853,18 +3853,6 @@
    "license_note": "unknown - commercial packs (UR.FASTEDITOR); keep repo PRIVATE, verify before any public use"
   },
   {
-   "id": "desktop-sfx-1000-ur-fasteditor-sfx-336-sfx-memes-sound-effect-in-anime-world",
-   "filename": "Sound effect - in anime world.wav",
-   "repo_path": "sfx/misc/desktop-sfx-1000-ur-fasteditor-sfx-336-sfx-memes-sound-effect-in-anime-world.wav",
-   "ext": ".wav",
-   "size_bytes": 39758614,
-   "sha256": "621b9d6af4beeaab1293197074e769c46dd5c813fbbc7e4e741ffaa6e7fc46f8",
-   "source": "desktop-sfx",
-   "category": "misc",
-   "tags": [],
-   "license_note": "unknown - commercial packs (UR.FASTEDITOR); keep repo PRIVATE, verify before any public use"
-  },
-  {
    "id": "desktop-sfx-1000-ur-fasteditor-sfx-336-sfx-memes-stupid-gag-01",
    "filename": "Stupid Gag 01.mp3",
    "repo_path": "sfx/misc/desktop-sfx-1000-ur-fasteditor-sfx-336-sfx-memes-stupid-gag-01.mp3",
@@ -4762,21 +4750,6 @@
    "source": "desktop-sfx",
    "category": "misc",
    "tags": [],
-   "license_note": "unknown - commercial packs (UR.FASTEDITOR); keep repo PRIVATE, verify before any public use"
-  },
-  {
-   "id": "desktop-sfx-1000-ur-fasteditor-sfx-336-sfx-mix-phil-michalski-sci-fi-ambiance-motion-in-space-distant-high-bleep",
-   "filename": "Phil Michalski - Sci Fi Ambiance Motion in Space Distant High Bleep.wav",
-   "repo_path": "sfx/nature-loop/desktop-sfx-1000-ur-fasteditor-sfx-336-sfx-mix-phil-michalski-sci-fi-ambiance-motion-in-space-distant-high-bleep.wav",
-   "ext": ".wav",
-   "size_bytes": 62616166,
-   "sha256": "d47bc7affa98d5bb9562cf0966be989849b1c4e87b76dc33b3c67e2a4876dcba",
-   "source": "desktop-sfx",
-   "category": "nature-loop",
-   "tags": [
-    "amb",
-    "nature-loop"
-   ],
    "license_note": "unknown - commercial packs (UR.FASTEDITOR); keep repo PRIVATE, verify before any public use"
   },
   {
@@ -24292,36 +24265,6 @@
    "license_note": "mixed CC0 (Kenney/RubberDuck) + freesound - verify per legacy folder before publishing"
   },
   {
-   "id": "b-audio-library-the-shop-theshopcollection-convenience-store-drinks-fridge-drone",
-   "filename": "TheShopCollection_convenience_store_drinks_fridge_drone.wav",
-   "repo_path": "sfx/nature-loop/b-audio-library-the-shop-theshopcollection-convenience-store-drinks-fridge-drone.wav",
-   "ext": ".wav",
-   "size_bytes": 9245316,
-   "sha256": "222545244c0eed4bb924a3616d1103156d942776681634698f7fa3b11fe99b9d",
-   "source": "b-audio-library",
-   "category": "nature-loop",
-   "tags": [
-    "drone",
-    "nature-loop"
-   ],
-   "license_note": "mixed CC0 (Kenney/RubberDuck) + freesound - verify per legacy folder before publishing"
-  },
-  {
-   "id": "b-audio-library-the-shop-theshopcollection-convenience-store-drinks-fridge-drone-2",
-   "filename": "TheShopCollection_convenience_store_drinks_fridge_drone_2.wav",
-   "repo_path": "sfx/nature-loop/b-audio-library-the-shop-theshopcollection-convenience-store-drinks-fridge-drone-2.wav",
-   "ext": ".wav",
-   "size_bytes": 10457406,
-   "sha256": "982a570343a772a9b82fd5a98df4edd3ea48785b23aebac2631617f1113a7709",
-   "source": "b-audio-library",
-   "category": "nature-loop",
-   "tags": [
-    "drone",
-    "nature-loop"
-   ],
-   "license_note": "mixed CC0 (Kenney/RubberDuck) + freesound - verify per legacy folder before publishing"
-  },
-  {
    "id": "b-audio-library-venn-evil-laugh-eviljest",
    "filename": "eviljest.flac",
    "repo_path": "sfx/crowd-voice/b-audio-library-venn-evil-laugh-eviljest.flac",
@@ -24414,7 +24357,7 @@
   {
    "id": "lotsofsounds-cc0-fs-117616-fireworks-explosion",
    "filename": "fs-117616 - Fireworks Explosion.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-117616-fireworks-explosion.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-117616 - Fireworks Explosion.mp3",
    "ext": ".mp3",
    "size_bytes": 131703,
    "sha256": "83a4970f3a5ce3eaa0886812d0bd513df6fb87273cfcf9c2246831a8d5b7674c",
@@ -24431,7 +24374,7 @@
   {
    "id": "lotsofsounds-cc0-fs-118419-night-crickets",
    "filename": "fs-118419 - Night Crickets.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-118419-night-crickets.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-118419 - Night Crickets.mp3",
    "ext": ".mp3",
    "size_bytes": 777093,
    "sha256": "7629328b419d7aa183789e67e113cddd8ae1062e8571e8015ffaa91948a3581a",
@@ -24449,7 +24392,7 @@
   {
    "id": "lotsofsounds-cc0-fs-121800-gong-strike",
    "filename": "fs-121800 - Gong Strike.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-121800-gong-strike.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-121800 - Gong Strike.mp3",
    "ext": ".mp3",
    "size_bytes": 127697,
    "sha256": "8d93d866990420b220d0c05625294142a55170013bcc8f30597b460a2becb59a",
@@ -24464,7 +24407,7 @@
   {
    "id": "lotsofsounds-cc0-fs-127845-tank-cannon-fire",
    "filename": "fs-127845 - Tank Cannon Fire.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-127845-tank-cannon-fire.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-127845 - Tank Cannon Fire.mp3",
    "ext": ".mp3",
    "size_bytes": 105026,
    "sha256": "59f2def823055fc28241ff21eaba3e707ed649bee9ae3a6167d5a2ab724501dc",
@@ -24490,7 +24433,7 @@
   {
    "id": "lotsofsounds-cc0-fs-130692-wind-beach",
    "filename": "fs-130692 - Wind Beach.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-130692-wind-beach.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-130692 - Wind Beach.mp3",
    "ext": ".mp3",
    "size_bytes": 1367472,
    "sha256": "8426a9fec59f2f2fa6998bdd69651b5f77ba04cc019e1f83f6264e91642e491a",
@@ -24510,7 +24453,7 @@
   {
    "id": "lotsofsounds-cc0-fs-131260-beach-waves-and-tide",
    "filename": "fs-131260 - Beach Waves and Tide.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-131260-beach-waves-and-tide.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-131260 - Beach Waves and Tide.mp3",
    "ext": ".mp3",
    "size_bytes": 2006831,
    "sha256": "19def505b5b61bb4e1bde0e8ed93693a1e2354a3cf644c4e2f7d6ef0b4a66ee1",
@@ -24532,7 +24475,7 @@
   {
    "id": "lotsofsounds-cc0-fs-131276-rocky-sea-shore",
    "filename": "fs-131276 - Rocky Sea Shore.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-131276-rocky-sea-shore.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-131276 - Rocky Sea Shore.mp3",
    "ext": ".mp3",
    "size_bytes": 1754228,
    "sha256": "472ed6a013d78378d6c16f68ececf3dfca75c1e61b1ebd993714d28478a0d4f7",
@@ -24556,7 +24499,7 @@
   {
    "id": "lotsofsounds-cc0-fs-132929-explosion-with-debris",
    "filename": "fs-132929 - Explosion With Debris.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-132929-explosion-with-debris.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-132929 - Explosion With Debris.mp3",
    "ext": ".mp3",
    "size_bytes": 172193,
    "sha256": "c731b947e074f4c30de713ec291961b751125868521ffd66b0a5c97a867c38ae",
@@ -24574,7 +24517,7 @@
   {
    "id": "lotsofsounds-cc0-fs-137961-night-swamp-ambience",
    "filename": "fs-137961 - Night Swamp Ambience.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-137961-night-swamp-ambience.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-137961 - Night Swamp Ambience.mp3",
    "ext": ".mp3",
    "size_bytes": 1468227,
    "sha256": "000ada1998ff847585cb18597b8ec421e96d27a355a9af069babdb56929823d0",
@@ -24597,7 +24540,7 @@
   {
    "id": "lotsofsounds-cc0-fs-138681-battle-march-loop",
    "filename": "fs-138681 - Battle March Loop.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-138681-battle-march-loop.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-138681 - Battle March Loop.mp3",
    "ext": ".mp3",
    "size_bytes": 204127,
    "sha256": "05f9b935ae6fe5f97454ebff46c786c145374d4ee46b6fc5e5f12e2406340dc0",
@@ -24621,7 +24564,7 @@
   {
    "id": "lotsofsounds-cc0-fs-145213-ocean-waves-loop",
    "filename": "fs-145213 - Ocean Waves Loop.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-145213-ocean-waves-loop.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-145213 - Ocean Waves Loop.mp3",
    "ext": ".mp3",
    "size_bytes": 1287926,
    "sha256": "1e237a966a0d3c47d459f16577bee3c64e41b4a0ed80d7070e7fb5bc8760efa3",
@@ -24646,7 +24589,7 @@
   {
    "id": "lotsofsounds-cc0-fs-146765-heart-beat",
    "filename": "fs-146765 - Heart Beat.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-146765-heart-beat.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-146765 - Heart Beat.mp3",
    "ext": ".mp3",
    "size_bytes": 1149756,
    "sha256": "68618bb29cde3e0cb6ecd019dd2fd287610ecd6047abf40b85cd827ab7e22bc9",
@@ -24666,7 +24609,7 @@
   {
    "id": "lotsofsounds-cc0-fs-148288-walkingonpineneedles-forest-ambience",
    "filename": "fs-148288 - Walkingonpineneedles Forest Ambience.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-148288-walkingonpineneedles-forest-ambience.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-148288 - Walkingonpineneedles Forest Ambience.mp3",
    "ext": ".mp3",
    "size_bytes": 2396008,
    "sha256": "2a820f676699fd9fa7bc054bec8c5b89c44bd927c0c4a0ad987b6fcfb2392c3d",
@@ -24691,7 +24634,7 @@
   {
    "id": "lotsofsounds-cc0-fs-149011-early-spring-lake-birds",
    "filename": "fs-149011 - Early Spring Lake Birds.mp3",
-   "repo_path": "sfx/cartoon/lotsofsounds-cc0-fs-149011-early-spring-lake-birds.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-149011 - Early Spring Lake Birds.mp3",
    "ext": ".mp3",
    "size_bytes": 2568298,
    "sha256": "9b8ae9898fc73ec64f4566e25f3d5e6fa7fbc8c2ccd228f1d49309cf4d5fb393",
@@ -24722,7 +24665,7 @@
   {
    "id": "lotsofsounds-cc0-fs-150175-night-peepers-and-coyotes",
    "filename": "fs-150175 - Night Peepers And Coyotes.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-150175-night-peepers-and-coyotes.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-150175 - Night Peepers And Coyotes.mp3",
    "ext": ".mp3",
    "size_bytes": 1443772,
    "sha256": "b50e1149e79aaefef3fbeffe592ba940dcf8b64671f132e72523c5b9f783da59",
@@ -24745,7 +24688,7 @@
   {
    "id": "lotsofsounds-cc0-fs-151447-long-rumbling-thunder",
    "filename": "fs-151447 - Long Rumbling Thunder.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-151447-long-rumbling-thunder.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-151447 - Long Rumbling Thunder.mp3",
    "ext": ".mp3",
    "size_bytes": 1536793,
    "sha256": "3702ab414fc9702b01d3bfeec916e9a746fc5b5007c1e589770355b7044d581f",
@@ -24780,7 +24723,7 @@
   {
    "id": "lotsofsounds-cc0-fs-156498-distant-explosion",
    "filename": "fs-156498 - Distant Explosion.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-156498-distant-explosion.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-156498 - Distant Explosion.mp3",
    "ext": ".mp3",
    "size_bytes": 215184,
    "sha256": "3c6ae6b80fd16dbe0be97691470937189693e52fb5fe7f3ed94c68cdda9f7ebf",
@@ -24810,7 +24753,7 @@
   {
    "id": "lotsofsounds-cc0-fs-156500-big-far-explosion",
    "filename": "fs-156500 - Big Far Explosion.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-156500-big-far-explosion.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-156500 - Big Far Explosion.mp3",
    "ext": ".mp3",
    "size_bytes": 247296,
    "sha256": "ad4fc81375aa32ecb2f49f4a59e67a95dea096d1ddad66ea55747b547c739b80",
@@ -24842,7 +24785,7 @@
   {
    "id": "lotsofsounds-cc0-fs-160421-electric-shock-zap",
    "filename": "fs-160421 - Electric Shock Zap.mp3",
-   "repo_path": "sfx/ui-click/lotsofsounds-cc0-fs-160421-electric-shock-zap.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-160421 - Electric Shock Zap.mp3",
    "ext": ".mp3",
    "size_bytes": 84864,
    "sha256": "eb78444af31528ad7421b7a7b5d7f75ebc80882aa3525417d60d391e75baabc7",
@@ -24862,7 +24805,7 @@
   {
    "id": "lotsofsounds-cc0-fs-160504-human-heartbeat",
    "filename": "fs-160504 - Human Heartbeat.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-160504-human-heartbeat.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-160504 - Human Heartbeat.mp3",
    "ext": ".mp3",
    "size_bytes": 2043552,
    "sha256": "8614b757729a375495268908c149f3043af6d40c9f4d9dff5c51f568b4ba4f83",
@@ -24879,7 +24822,7 @@
   {
    "id": "lotsofsounds-cc0-fs-164785-int-cave-room-tone",
    "filename": "fs-164785 - Int Cave Room Tone.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-164785-int-cave-room-tone.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-164785 - Int Cave Room Tone.mp3",
    "ext": ".mp3",
    "size_bytes": 2636832,
    "sha256": "150485e6b3c2882a5500d4e9035796092ab995d1be69bf2931c7df274db0fed2",
@@ -24900,7 +24843,7 @@
   {
    "id": "lotsofsounds-cc0-fs-166307-nearby-river",
    "filename": "fs-166307 - Nearby River.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-166307-nearby-river.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-166307 - Nearby River.mp3",
    "ext": ".mp3",
    "size_bytes": 1970352,
    "sha256": "24e84f4138123802ca7cc3ba570c4034413384a87a3b36cadcb9c177796d746e",
@@ -24926,7 +24869,7 @@
   {
    "id": "lotsofsounds-cc0-fs-168558-tribal-build-music",
    "filename": "fs-168558 - Tribal Build Music.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-168558-tribal-build-music.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-168558 - Tribal Build Music.mp3",
    "ext": ".mp3",
    "size_bytes": 1890455,
    "sha256": "35b6ff223063aedb0ac0f1227251fc9e0d134168ce9aa8254431104058edc206",
@@ -24943,7 +24886,7 @@
   {
    "id": "lotsofsounds-cc0-fs-176617-calm-sea-waves",
    "filename": "fs-176617 - Calm Sea Waves.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-176617-calm-sea-waves.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-176617 - Calm Sea Waves.mp3",
    "ext": ".mp3",
    "size_bytes": 5443700,
    "sha256": "e1872825c483f05a168a3a9f77e9d28f815276ec1adcb7e076df4a7e8e417ba0",
@@ -24966,7 +24909,7 @@
   {
    "id": "lotsofsounds-cc0-fs-18654-synthesized-gong",
    "filename": "fs-18654 - Synthesized Gong.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-18654-synthesized-gong.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-18654 - Synthesized Gong.mp3",
    "ext": ".mp3",
    "size_bytes": 36720,
    "sha256": "a8cfaa69e0a412c452fc9e48e88308e04b87c60a1fa6fa2047b3c114b7f2725b",
@@ -24981,7 +24924,7 @@
   {
    "id": "lotsofsounds-cc0-fs-191327-old-clock-ticking",
    "filename": "fs-191327 - Old Clock Ticking.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-191327-old-clock-ticking.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-191327 - Old Clock Ticking.mp3",
    "ext": ".mp3",
    "size_bytes": 200448,
    "sha256": "00ecdcd54d06022e12d3635983b2c03dfe75a85a24c789964368fa81f7cb71f0",
@@ -24999,7 +24942,7 @@
   {
    "id": "lotsofsounds-cc0-fs-191876-gentle-stream",
    "filename": "fs-191876 - Gentle Stream.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-191876-gentle-stream.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-191876 - Gentle Stream.mp3",
    "ext": ".mp3",
    "size_bytes": 1388616,
    "sha256": "d064d4c015bbb0258110d4817bed754e26c22df33cda505029e15e2a255d3f9d",
@@ -25018,7 +24961,7 @@
   {
    "id": "lotsofsounds-cc0-fs-193785-distant-ocean-waves",
    "filename": "fs-193785 - Distant Ocean Waves.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-193785-distant-ocean-waves.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-193785 - Distant Ocean Waves.mp3",
    "ext": ".mp3",
    "size_bytes": 1616256,
    "sha256": "6915b65bfc830e3a020fe65edffa71c8c9cdf871279cebe3e0661be5e1debd3e",
@@ -25039,7 +24982,7 @@
   {
    "id": "lotsofsounds-cc0-fs-193786-close-up-ocean-waves",
    "filename": "fs-193786 - Close-Up Ocean Waves.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-193786-close-up-ocean-waves.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-193786 - Close-Up Ocean Waves.mp3",
    "ext": ".mp3",
    "size_bytes": 2491104,
    "sha256": "88b1f91660b824755b2c78ab55bf39df92c6ab40018a16b2dfe666d5f99d4dac",
@@ -25060,7 +25003,7 @@
   {
    "id": "lotsofsounds-cc0-fs-193787-waves-rocks",
    "filename": "fs-193787 - Waves Rocks.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-193787-waves-rocks.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-193787 - Waves Rocks.mp3",
    "ext": ".mp3",
    "size_bytes": 1044912,
    "sha256": "a4fadf73e80d065784484c8637b9a5ca47b32bbd39881ae540e3332d44af3a00",
@@ -25087,7 +25030,7 @@
   {
    "id": "lotsofsounds-cc0-fs-193811-creepy-layered-whispers",
    "filename": "fs-193811 - Creepy Layered Whispers.mp3",
-   "repo_path": "sfx/crowd-voice/lotsofsounds-cc0-fs-193811-creepy-layered-whispers.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-193811 - Creepy Layered Whispers.mp3",
    "ext": ".mp3",
    "size_bytes": 406411,
    "sha256": "23f0df03973407cb7f32f8a6801f421de97ccf2637699adb4e7e2ac9ba8ba9b0",
@@ -25117,7 +25060,7 @@
   {
    "id": "lotsofsounds-cc0-fs-20702-drone-sound",
    "filename": "fs-20702 - Drone Sound.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-20702-drone-sound.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-20702 - Drone Sound.mp3",
    "ext": ".mp3",
    "size_bytes": 1299463,
    "sha256": "7512aea665c4131f339f2c4e61a8960a52a423d23781abee952cb03ac6c62b08",
@@ -25137,7 +25080,7 @@
   {
    "id": "lotsofsounds-cc0-fs-209560-tribal-rhythm-loop",
    "filename": "fs-209560 - Tribal Rhythm Loop.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-209560-tribal-rhythm-loop.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-209560 - Tribal Rhythm Loop.mp3",
    "ext": ".mp3",
    "size_bytes": 330296,
    "sha256": "86b0d4aa49bb666b9b404a66ab385a98cdd771bcdaf0b4392697c1be25c24b12",
@@ -25160,7 +25103,7 @@
   {
    "id": "lotsofsounds-cc0-fs-209701-rain-ambience-loop",
    "filename": "fs-209701 - Rain Ambience Loop.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-209701-rain-ambience-loop.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-209701 - Rain Ambience Loop.mp3",
    "ext": ".mp3",
    "size_bytes": 398670,
    "sha256": "8e31619b8a171360be34caf0050f8af30881cdad4f6a1b8c418a082c53e7ab0f",
@@ -25177,7 +25120,7 @@
   {
    "id": "lotsofsounds-cc0-fs-210571-wall-clock-ticking",
    "filename": "fs-210571 - Wall Clock Ticking.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-210571-wall-clock-ticking.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-210571 - Wall Clock Ticking.mp3",
    "ext": ".mp3",
    "size_bytes": 262224,
    "sha256": "fcec3ba176889e2c079dbbe6bcc581c6db3b616d13043aa66039137d5fcd3769",
@@ -25198,7 +25141,7 @@
   {
    "id": "lotsofsounds-cc0-fs-21409-deep-heartbeat",
    "filename": "fs-21409 - Deep Heartbeat.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-21409-deep-heartbeat.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-21409 - Deep Heartbeat.mp3",
    "ext": ".mp3",
    "size_bytes": 892760,
    "sha256": "3988564ca8a5bae86a08742aac34393c48f88639fb5c5389e5d84155dc792a9d",
@@ -25216,7 +25159,7 @@
   {
    "id": "lotsofsounds-cc0-fs-221477-time-nightmares",
    "filename": "fs-221477 - Time Nightmares.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-221477-time-nightmares.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-221477 - Time Nightmares.mp3",
    "ext": ".mp3",
    "size_bytes": 717024,
    "sha256": "3b8b737871e4ea62aed773a1238adc6fe09bdfaf1d4d712f7d1dd10384c254db",
@@ -25259,7 +25202,7 @@
   {
    "id": "lotsofsounds-cc0-fs-223960-japanese-forest-night-wind",
    "filename": "fs-223960 - Japanese Forest Night Wind.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-223960-japanese-forest-night-wind.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-223960 - Japanese Forest Night Wind.mp3",
    "ext": ".mp3",
    "size_bytes": 1543392,
    "sha256": "10e1e590202c3768573ca6ec586897a5e061776bc121fbbcef4ee7ee369ebba1",
@@ -25286,7 +25229,7 @@
   {
    "id": "lotsofsounds-cc0-fs-233357-creatures-in-dark",
    "filename": "fs-233357 - Creatures In Dark.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-233357-creatures-in-dark.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-233357 - Creatures In Dark.mp3",
    "ext": ".mp3",
    "size_bytes": 234982,
    "sha256": "d5c2f789297c00c2bdfd59ba012edf9617c16e2460f4be4ceccb97d12abde971",
@@ -25313,7 +25256,7 @@
   {
    "id": "lotsofsounds-cc0-fs-233360-entering-the-dungeon-3",
    "filename": "fs-233360 - Entering The Dungeon 3.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-233360-entering-the-dungeon-3.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-233360 - Entering The Dungeon 3.mp3",
    "ext": ".mp3",
    "size_bytes": 224059,
    "sha256": "d1dede621dbb53ac300cf8b181d0b525eaa8b42a1038fff7366e58468c4b0def",
@@ -25340,7 +25283,7 @@
   {
    "id": "lotsofsounds-cc0-fs-233364-vinyl-horror-sting",
    "filename": "fs-233364 - Vinyl Horror Sting.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-233364-vinyl-horror-sting.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-233364 - Vinyl Horror Sting.mp3",
    "ext": ".mp3",
    "size_bytes": 161237,
    "sha256": "e7bd554a80b2e496af572666c3590b8c4dbc9f9c6bfe7357d389f0d7104a53db",
@@ -25367,7 +25310,7 @@
   {
    "id": "lotsofsounds-cc0-fs-234345-epic-transition-drum",
    "filename": "fs-234345 - Epic Transition Drum.mp3",
-   "repo_path": "sfx/transition/lotsofsounds-cc0-fs-234345-epic-transition-drum.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-234345 - Epic Transition Drum.mp3",
    "ext": ".mp3",
    "size_bytes": 304724,
    "sha256": "7af7fd46f866238a6c5c4f57b3374538516af26412d87e8c15740bf4fabcc2fe",
@@ -25400,7 +25343,7 @@
   {
    "id": "lotsofsounds-cc0-fs-234346-epic-trailer-drum",
    "filename": "fs-234346 - Epic Trailer Drum.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-234346-epic-trailer-drum.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-234346 - Epic Trailer Drum.mp3",
    "ext": ".mp3",
    "size_bytes": 179115,
    "sha256": "e6cb115ff8e0ddedd6976efaffd11be8282e0776af624a38fe1e04727a83037e",
@@ -25433,7 +25376,7 @@
   {
    "id": "lotsofsounds-cc0-fs-236955-waterfall-in-polish-mountains",
    "filename": "fs-236955 - Waterfall in Polish Mountains.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-236955-waterfall-in-polish-mountains.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-236955 - Waterfall in Polish Mountains.mp3",
    "ext": ".mp3",
    "size_bytes": 1590743,
    "sha256": "b0160182f47c1e01b5a7c4c468eb823afd1ebec9b5c50e7c3eedfd8340e17e0c",
@@ -25457,7 +25400,7 @@
   {
    "id": "lotsofsounds-cc0-fs-255111-cinematic-boom-impact",
    "filename": "fs-255111 - Cinematic Boom Impact.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-255111-cinematic-boom-impact.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-255111 - Cinematic Boom Impact.mp3",
    "ext": ".mp3",
    "size_bytes": 172167,
    "sha256": "783f9329845eec9fe7078aa4bd769238c45891b8d25901366eb88093ca973fdf",
@@ -25490,7 +25433,7 @@
   {
    "id": "lotsofsounds-cc0-fs-256445-ambience-darkgrey",
    "filename": "fs-256445 - Ambience Darkgrey.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-256445-ambience-darkgrey.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-256445 - Ambience Darkgrey.mp3",
    "ext": ".mp3",
    "size_bytes": 1220231,
    "sha256": "050ee10a1b3907f4a3f715900548456991f60e5254ec3ee770edb12108ffb196",
@@ -25519,7 +25462,7 @@
   {
    "id": "lotsofsounds-cc0-fs-262876-day-of-dead-celebration",
    "filename": "fs-262876 - Day Of Dead Celebration.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-262876-day-of-dead-celebration.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-262876 - Day Of Dead Celebration.mp3",
    "ext": ".mp3",
    "size_bytes": 2174400,
    "sha256": "eb76c41570d3bf410af3fa04831b97056d9d95a97050efeed79939207b6fb135",
@@ -25545,7 +25488,7 @@
   {
    "id": "lotsofsounds-cc0-fs-278903-ethereal-choir-pad",
    "filename": "fs-278903 - Ethereal Choir Pad.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-278903-ethereal-choir-pad.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-278903 - Ethereal Choir Pad.mp3",
    "ext": ".mp3",
    "size_bytes": 425813,
    "sha256": "623e724b51e25b3e3ca5a213fad66dc581345bbf87da6468bdc2c229b993786d",
@@ -25586,7 +25529,7 @@
   {
    "id": "lotsofsounds-cc0-fs-316797-ghostly-whispers-spooky",
    "filename": "fs-316797 - Ghostly Whispers Spooky.mp3",
-   "repo_path": "sfx/crowd-voice/lotsofsounds-cc0-fs-316797-ghostly-whispers-spooky.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-316797 - Ghostly Whispers Spooky.mp3",
    "ext": ".mp3",
    "size_bytes": 425263,
    "sha256": "527b087bb9d810a54f5428f948f8671282a5ba4dac0690e0642472029eb348da",
@@ -25618,7 +25561,7 @@
   {
    "id": "lotsofsounds-cc0-fs-324493-blustery-mountain-wind",
    "filename": "fs-324493 - Blustery Mountain Wind.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-324493-blustery-mountain-wind.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-324493 - Blustery Mountain Wind.mp3",
    "ext": ".mp3",
    "size_bytes": 1491840,
    "sha256": "37a3200e03c0809f159fb858cec09ffd2066455000aea756662f57bf733f14e9",
@@ -25644,7 +25587,7 @@
   {
    "id": "lotsofsounds-cc0-fs-328312-mayan-ceremony-chanting",
    "filename": "fs-328312 - Mayan Ceremony Chanting.mp3",
-   "repo_path": "sfx/crowd-voice/lotsofsounds-cc0-fs-328312-mayan-ceremony-chanting.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-328312 - Mayan Ceremony Chanting.mp3",
    "ext": ".mp3",
    "size_bytes": 9088512,
    "sha256": "b1ca88c21710d79a05870a0aaaa19f1991f2815dd34031af8fef7820bb2f11f9",
@@ -25687,7 +25630,7 @@
   {
    "id": "lotsofsounds-cc0-fs-329027-war-drums",
    "filename": "fs-329027 - War Drums.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-329027-war-drums.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-329027 - War Drums.mp3",
    "ext": ".mp3",
    "size_bytes": 784586,
    "sha256": "6836f976e71c905c1b6632968e452c53d86c9bd44952e133c8286f067a89ed88",
@@ -25714,7 +25657,7 @@
   {
    "id": "lotsofsounds-cc0-fs-333930-echoes-from-the-past",
    "filename": "fs-333930 - Echoes from the Past.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-333930-echoes-from-the-past.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-333930 - Echoes from the Past.mp3",
    "ext": ".mp3",
    "size_bytes": 1670979,
    "sha256": "c9a5b7b6b6b5fed1c7093bb6a0813e89903d52d72e366a870011bff80aa4c24b",
@@ -25748,7 +25691,7 @@
   {
    "id": "lotsofsounds-cc0-fs-341611-electricity-arc-buzz",
    "filename": "fs-341611 - Electricity Arc Buzz.mp3",
-   "repo_path": "sfx/ui-click/lotsofsounds-cc0-fs-341611-electricity-arc-buzz.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-341611 - Electricity Arc Buzz.mp3",
    "ext": ".mp3",
    "size_bytes": 190944,
    "sha256": "632f8f43c41a03ae9211336fc3f23dfd1bf98eb6dbc3978bbe450bf148efc23d",
@@ -25787,7 +25730,7 @@
   {
    "id": "lotsofsounds-cc0-fs-342465-epic-tribe-drum-loop",
    "filename": "fs-342465 - Epic Tribe Drum Loop.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-342465-epic-tribe-drum-loop.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-342465 - Epic Tribe Drum Loop.mp3",
    "ext": ".mp3",
    "size_bytes": 196499,
    "sha256": "36dcdc3859b2d4fc0ef99908ac5a4255214d4ce1ffc60a6250c34c08d53650a7",
@@ -25811,7 +25754,7 @@
   {
    "id": "lotsofsounds-cc0-fs-353145-cinematic-pad-harmony",
    "filename": "fs-353145 - Cinematic Pad Harmony.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-353145-cinematic-pad-harmony.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-353145 - Cinematic Pad Harmony.mp3",
    "ext": ".mp3",
    "size_bytes": 5328063,
    "sha256": "5ea5e26e4a154a3b85784c59d458db6fb1d212a2ccf445dadb5fb4bad946e74b",
@@ -25851,7 +25794,7 @@
   {
    "id": "lotsofsounds-cc0-fs-368146-tension-drone",
    "filename": "fs-368146 - Tension Drone.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-368146-tension-drone.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-368146 - Tension Drone.mp3",
    "ext": ".mp3",
    "size_bytes": 5832384,
    "sha256": "2b74ee4a641b097fc593a6ce6df6567297d32441bbfb47db6786892588985259",
@@ -25894,7 +25837,7 @@
   {
    "id": "lotsofsounds-cc0-fs-371194-cinematic-monster-drone",
    "filename": "fs-371194 - Cinematic Monster Drone.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-371194-cinematic-monster-drone.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-371194 - Cinematic Monster Drone.mp3",
    "ext": ".mp3",
    "size_bytes": 911424,
    "sha256": "df0dcf6842d5a391efe22a5ed97e061433f5ff2e54df81f070f79561285908ee",
@@ -25937,7 +25880,7 @@
   {
    "id": "lotsofsounds-cc0-fs-376710-cornish-sea-cave",
    "filename": "fs-376710 - Cornish Sea Cave.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-376710-cornish-sea-cave.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-376710 - Cornish Sea Cave.mp3",
    "ext": ".mp3",
    "size_bytes": 2507085,
    "sha256": "fe8ca1d6e0a0ddd740f16ac8466868689fd1e8691a37753b3b96dbfc7eb79c24",
@@ -25975,7 +25918,7 @@
   {
    "id": "lotsofsounds-cc0-fs-387221-suspense-orchestral-loop-3",
    "filename": "fs-387221 - Suspense Orchestral Loop 3.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-387221-suspense-orchestral-loop-3.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-387221 - Suspense Orchestral Loop 3.mp3",
    "ext": ".mp3",
    "size_bytes": 1966703,
    "sha256": "46654a6d223ba7cc18175a554d6fc43992bef4a4d92c524965c8d0b89b95b860",
@@ -26011,7 +25954,7 @@
   {
    "id": "lotsofsounds-cc0-fs-393067-electric-zap-arc",
    "filename": "fs-393067 - Electric Zap Arc.mp3",
-   "repo_path": "sfx/ui-click/lotsofsounds-cc0-fs-393067-electric-zap-arc.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-393067 - Electric Zap Arc.mp3",
    "ext": ".mp3",
    "size_bytes": 95856,
    "sha256": "1038545cc4118ac1e60c19dd370d17065224c0c8591a33b497053eb7225260a5",
@@ -26036,7 +25979,7 @@
   {
    "id": "lotsofsounds-cc0-fs-402439-ominous-background",
    "filename": "fs-402439 - Ominous Background.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-402439-ominous-background.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-402439 - Ominous Background.mp3",
    "ext": ".mp3",
    "size_bytes": 1222223,
    "sha256": "3e6cce2660655a15b5f8a9e83efc7837084dbc00ca6a3449f0ff9049cf9ca776",
@@ -26069,7 +26012,7 @@
   {
    "id": "lotsofsounds-cc0-fs-404369-rising-breath-effect",
    "filename": "fs-404369 - Rising Breath Effect.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-404369-rising-breath-effect.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-404369 - Rising Breath Effect.mp3",
    "ext": ".mp3",
    "size_bytes": 508648,
    "sha256": "5c30eed0ac423ec8f670ae2f2da3e8d0d42fcc42781501ee15839deb3b7eb57d",
@@ -26096,7 +26039,7 @@
   {
    "id": "lotsofsounds-cc0-fs-413983-rising-noise-sweep",
    "filename": "fs-413983 - Rising Noise Sweep.mp3",
-   "repo_path": "sfx/transition/lotsofsounds-cc0-fs-413983-rising-noise-sweep.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-413983 - Rising Noise Sweep.mp3",
    "ext": ".mp3",
    "size_bytes": 848112,
    "sha256": "22ae478d803305ef727db41b206aa734504f62c4f26e5a8a2ea0df3820738ee9",
@@ -26128,7 +26071,7 @@
   {
    "id": "lotsofsounds-cc0-fs-426709-mystery-house-theme",
    "filename": "fs-426709 - Mystery House Theme.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-426709-mystery-house-theme.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-426709 - Mystery House Theme.mp3",
    "ext": ".mp3",
    "size_bytes": 187762,
    "sha256": "9d9a3dc3a6619816353b94ccb359ffb74fd315ab9edae3f7cf63ad4293fb2278",
@@ -26148,7 +26091,7 @@
   {
    "id": "lotsofsounds-cc0-fs-465858-horror-drone-music",
    "filename": "fs-465858 - Horror Drone Music.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-465858-horror-drone-music.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-465858 - Horror Drone Music.mp3",
    "ext": ".mp3",
    "size_bytes": 2437960,
    "sha256": "30f3314dce9e2aec9d13a1ce91790d3b8fe85acdfe86bf1217ed17688e9ed6c4",
@@ -26190,7 +26133,7 @@
   {
    "id": "lotsofsounds-cc0-fs-473523-black-gong-deep-slam",
    "filename": "fs-473523 - Black Gong Deep Slam.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-473523-black-gong-deep-slam.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-473523 - Black Gong Deep Slam.mp3",
    "ext": ".mp3",
    "size_bytes": 412032,
    "sha256": "37e3f252d176c16b0381cd8df7ebd23d991262438cc75a008dc60b4a328df8b7",
@@ -26212,7 +26155,7 @@
   {
    "id": "lotsofsounds-cc0-fs-510239-cinematic-rise-impact",
    "filename": "fs-510239 - Cinematic Rise Impact.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-510239-cinematic-rise-impact.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-510239 - Cinematic Rise Impact.mp3",
    "ext": ".mp3",
    "size_bytes": 92615,
    "sha256": "63ae32c7f6a40c13001f7b3bf2fdeabff4e5fc99b80cb506eab6829d1a67b49c",
@@ -26247,7 +26190,7 @@
   {
    "id": "lotsofsounds-cc0-fs-510246-riser-build-up-effect",
    "filename": "fs-510246 - Riser Build-Up Effect.mp3",
-   "repo_path": "sfx/transition/lotsofsounds-cc0-fs-510246-riser-build-up-effect.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-510246 - Riser Build-Up Effect.mp3",
    "ext": ".mp3",
    "size_bytes": 105416,
    "sha256": "12e718887873cc95d784b38de22d4db833764885bdcacd4065d8e77b8108d97f",
@@ -26282,7 +26225,7 @@
   {
    "id": "lotsofsounds-cc0-fs-553887-cabin-rain-and-fire",
    "filename": "fs-553887 - Cabin Rain And Fire.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-553887-cabin-rain-and-fire.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-553887 - Cabin Rain And Fire.mp3",
    "ext": ".mp3",
    "size_bytes": 1427856,
    "sha256": "11e32bdc1f5fecf680b7ba26af3ed4fabea8b35a62464f85e69cf7c08cec4a3f",
@@ -26321,7 +26264,7 @@
   {
    "id": "lotsofsounds-cc0-fs-643411-nepal-flags-in-wind",
    "filename": "fs-643411 - Nepal Flags In Wind.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-643411-nepal-flags-in-wind.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-643411 - Nepal Flags In Wind.mp3",
    "ext": ".mp3",
    "size_bytes": 1674571,
    "sha256": "c1f9f551a6a3750b56b81ebcbd2917c5f937ecb800b24d04de91718842f49088",
@@ -26343,7 +26286,7 @@
   {
    "id": "lotsofsounds-cc0-fs-648536-cinematic-woosh-impact",
    "filename": "fs-648536 - Cinematic Woosh Impact.mp3",
-   "repo_path": "sfx/impact/lotsofsounds-cc0-fs-648536-cinematic-woosh-impact.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-648536 - Cinematic Woosh Impact.mp3",
    "ext": ".mp3",
    "size_bytes": 74112,
    "sha256": "da3ed8109254b3bba6291b5b73a57c8b347220188cd1d0d029dd851b43da31e9",
@@ -26386,7 +26329,7 @@
   {
    "id": "lotsofsounds-cc0-fs-648537-cinematic-woosh-rise",
    "filename": "fs-648537 - Cinematic Woosh Rise.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-648537-cinematic-woosh-rise.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-648537 - Cinematic Woosh Rise.mp3",
    "ext": ".mp3",
    "size_bytes": 87768,
    "sha256": "cd4e76d7dca1d4587201a8c517b21722f56741120b9492d1cfe5bc2befea3136",
@@ -26429,7 +26372,7 @@
   {
    "id": "lotsofsounds-cc0-fs-648538-cinematic-woosh-stinger",
    "filename": "fs-648538 - Cinematic Woosh Stinger.mp3",
-   "repo_path": "sfx/misc/lotsofsounds-cc0-fs-648538-cinematic-woosh-stinger.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-648538 - Cinematic Woosh Stinger.mp3",
    "ext": ".mp3",
    "size_bytes": 95232,
    "sha256": "e745e474d9080fd68efaaeea8affd35f8bcc0cd074929a68a24d7992c5bd2c43",
@@ -26472,7 +26415,7 @@
   {
    "id": "lotsofsounds-cc0-fs-653003-orchestral-toms-loop",
    "filename": "fs-653003 - Orchestral Toms Loop.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-653003-orchestral-toms-loop.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-653003 - Orchestral Toms Loop.mp3",
    "ext": ".mp3",
    "size_bytes": 152214,
    "sha256": "1bf8c3686e7b110d04ddd657eb2f4610547c7486e8584c6cd15914e349071b1a",
@@ -26498,7 +26441,7 @@
   {
    "id": "lotsofsounds-cc0-fs-680839-ghost-whisper",
    "filename": "fs-680839 - Ghost Whisper.mp3",
-   "repo_path": "sfx/crowd-voice/lotsofsounds-cc0-fs-680839-ghost-whisper.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-680839 - Ghost Whisper.mp3",
    "ext": ".mp3",
    "size_bytes": 515705,
    "sha256": "312fae935019b57a114bab27785844b43501748cd623b388c09a4e1bac23d8cc",
@@ -26539,7 +26482,7 @@
   {
    "id": "lotsofsounds-cc0-fs-825858-monastery-chant-and-chimes",
    "filename": "fs-825858 - Monastery Chant and Chimes.mp3",
-   "repo_path": "sfx/crowd-voice/lotsofsounds-cc0-fs-825858-monastery-chant-and-chimes.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-825858 - Monastery Chant and Chimes.mp3",
    "ext": ".mp3",
    "size_bytes": 1900992,
    "sha256": "9e3b922f350ff7250dd9dd6310f69bcd9cf37650fea419f6fb8ad61442af3c01",
@@ -26584,7 +26527,7 @@
   {
    "id": "lotsofsounds-cc0-fs-854867-orbital-temple-drone",
    "filename": "fs-854867 - Orbital Temple Drone.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-854867-orbital-temple-drone.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-854867 - Orbital Temple Drone.mp3",
    "ext": ".mp3",
    "size_bytes": 6437184,
    "sha256": "ded872c97e85f5925c3c28bef47345c3412150a00d63b398ef8901f1cd676c82",
@@ -26624,7 +26567,7 @@
   {
    "id": "lotsofsounds-cc0-fs-867563-gentle-wind-chimes",
    "filename": "fs-867563 - Gentle Wind Chimes.mp3",
-   "repo_path": "sfx/nature-loop/lotsofsounds-cc0-fs-867563-gentle-wind-chimes.mp3",
+   "repo_path": "imports/lotsofsounds-cc0/fs-867563 - Gentle Wind Chimes.mp3",
    "ext": ".mp3",
    "size_bytes": 726525,
    "sha256": "d64e4d2bc842c4ffc89b1c3699f68828c5b488489197fe5830f4e4c17d5849ad",
