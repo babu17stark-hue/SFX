@@ -61,6 +61,11 @@ Add to `~/.config/opencode/opencode.jsonc`:
 
 Tools: `search_sfx(query, category, limit)`, `list_categories()`,
 `get_sfx_info(id)`, `download_sfx(id, dest_dir)` → returns `local_path`.
+
+**Skill:** [`skills/sfx-direction/SKILL.md`](skills/sfx-direction/SKILL.md) — which SFX for which
+genre/moment (cinematic void vs. comedy/meme vs. mythology/ancient earthy-mass palettes,
+anachronism bans, mixing gains, and this library's gaps + substitutes). Install locally by
+copying `skills/sfx-direction/` to `~/.agents/skills/sfx-direction/`.
 On another machine: clone `SFX`, set env instead of source roots —
 `SFX_GITHUB_OWNER=babu17stark-hue`, `SFX_GITHUB_REPO=SFX`, `SFX_GITHUB_TOKEN` (fine-grained, Contents:read).
 Downloads then come from GitHub into `~/.cache/sfx-mcp` on first use.
