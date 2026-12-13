@@ -29,18 +29,20 @@ SOURCES = [
     (USER / "Desktop" / "SFX", "desktop-sfx", "unknown - commercial packs (UR.FASTEDITOR); keep repo PRIVATE, verify before any public use"),
     (USER / "stickman-video-director" / "skills" / "directing-stickman-videos" / "assets" / "b-audio-library" / "audio",
      "b-audio-library", "mixed CC0 (Kenney/RubberDuck) + freesound - verify per legacy folder before publishing"),
+    (ROOT / "imports" / "lotsofsounds-cc0", "lotsofsounds-cc0",
+     "CC0 per Lots of Sounds free sample API README - verify per-sound terms before public redistribution (see imports/lotsofsounds-cc0/provenance.json)"),
 ]
 
 # keyword -> category (first hit wins after the generic checks in categorize())
 KEYWORDS: dict[str, list[str]] = {
     "transition": ["whoosh", "swoosh", "swish", "transition", "wipe", "riser", "sweep"],
     "camera": ["camera", "shutter"],
-    "ui-click": ["click", "tap", "ding", "bell", "pop", "button", "interface"],
-    "impact": ["hit", "impact", "thud", "thump", "boom", "crash", "slam", "punch", "metal_hit", "wood_hit"],
+    "ui-click": ["click", "tap", "ding", "bell", "pop", "button", "interface", "zap", "electric"],
+    "impact": ["hit", "impact", "thud", "thump", "boom", "crash", "slam", "punch", "metal_hit", "wood_hit", "drum", "explosion", "gong", "cannon", "heartbeat", "heart beat"],
     "cartoon": ["boing", "bounce", "squeak", "slide-whistle", "whistle", "boing", "spring", "cartoon"],
-    "nature-loop": ["rain", "water", "loop", "ambient", "amb", "birds", "crickets", "wind", "fire"],
+    "nature-loop": ["rain", "water", "loop", "ambient", "amb", "birds", "crickets", "wind", "fire", "ocean", "waves", "sea", "river", "stream", "waterfall", "beach", "tide", "surf"],
     "animals": ["dog", "cat", "horse", "gallop", "trot"],
-    "crowd-voice": ["applause", "crowd", "laughter", "laugh", "rimshot", "evil-laugh"],
+    "crowd-voice": ["applause", "crowd", "laughter", "laugh", "rimshot", "evil-laugh", "chant", "choir", "whisper"],
     "vehicle": ["car", "engine", "horn", "door"],
     "glass-break": ["glass", "break", "scratch", "record"],
 }
@@ -103,6 +105,13 @@ def main() -> int:
         path, _, note = s.partition(":")
         sources.append((Path(path), Path(path).name, note or "unknown"))
 
+    # provenance tags for the lotsofsounds import (fs-id -> tags), so e.g. "chant" finds files whose names lack the word
+    prov_tags: dict[str, list[str]] = {}
+    prov_path = ROOT / "imports" / "lotsofsounds-cc0" / "provenance.json"
+    if prov_path.exists():
+        for m in json.loads(prov_path.read_text(encoding="utf-8")):
+            prov_tags[m["id"]] = [str(t).lower() for t in m.get("tags", [])]
+
     seen_sha: set[str] = set()
     seen_id: set[str] = set()
     entries, skipped_dup, skipped_big, total_bytes = [], 0, 0, 0
@@ -125,6 +134,9 @@ def main() -> int:
             seen_sha.add(digest)
             folder = p.parent.name
             category, tags = categorize(p.name, folder)
+            if source_name == "lotsofsounds-cc0":
+                fs_id = p.stem.split(" - ")[0].strip().lower()
+                tags = sorted(set(tags) | set(prov_tags.get(fs_id, [])))
             sid = slugify("--".join([source_name, str(p.relative_to(root).parent), p.stem]))
             base, n = sid, 2
             while sid in seen_id:

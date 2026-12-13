@@ -137,22 +137,23 @@ Ask of every cue: *could this sound's source exist in this scene's world?*
 Deliberate exceptions must be *signposted* (a visual cut to the future/dream/
 cosmos, or an obvious joke freeze-frame) — otherwise delete the cue.
 
-## 8. Library gaps & substitutes (audited 2026-12-14)
+## 8. Library gaps & substitutes (updated 2026-12-14: lotsofsounds import)
 
-Zero/near-zero in catalog — use the substitute, and add real files later via
-`scripts/build_catalog.py --copy` (§9): **chant 0, drum/tribal 0, ancient 0,
-whisper 0, heartbeat 0, electric 0, ocean 0, river 0, explosion 0, gong 0,
-thud 0, dust 0.**
+On 2026-12-14, 38 CC0 gap-fillers were imported from the Lots of Sounds free
+sample API (`imports/lotsofsounds-cc0/`, provenance in `provenance.json`,
+source name `lotsofsounds-cc0`): **ocean waves ×8, river/stream/waterfall ×3,
+war/tribal drums ×6, chant/choir ×4, heartbeat ×3, whisper ×3, gong ×3,
+explosion ×5, electric ×3**. Search them directly now (`ocean`, `war drums`,
+`chant`, `heartbeat`, `gong`, `explosion`, `whisper`) — filenames carry the
+`fs-<id> - ` provenance prefix and catalog tags include the API tags.
+
+Still missing (use substitute): **ancient (as a term), thud, dust = 0.**
 
 | Missing | Substitute from this library |
 |---|---|
-| War drums / tribal drums | `low horn` + `deep hit` (chopped, rhythmic) + `wood hit` pattern |
-| Chanting crowd | `crowd` shouting file, low-passed & very quiet under `wind ambient` — or silence |
-| Heartbeat | `clock ticking tension` slowed/pitch −10%, or `deep hit` soft double-tap |
-| Ocean/river | `wave splash` (query `wave splash`), `water splash`, `drip water` |
-| Explosion (ancient-safe) | `rumble deep` + `stones` + `thunder` stack, heavily low-passed |
-| Gong/temple bell | `bell` heavy variants, `metal hit` large |
-| Whisper/voiceover texture | none — don't fake it; use `cave`/`wind` emptiness instead |
+| Thud (single soft impact) | `deep hit` at low gain, or `wood hit` |
+| Dust / earth-aftermath | `rumble deep` + `stones` + `wind ambient` swell |
+| Ancient *named* sounds | build from earth palette (§4) — there is no "ancient" file, by design |
 
 Strong-but-check-carefully: `braam` has exactly 1 file; `angels singing` 1;
 `fail` 1; `success` 1. Spending a singleton spends it for the whole video.
