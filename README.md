@@ -1,0 +1,106 @@
+# sfx-mcp — SFX library as MCP + API, backed by GitHub
+
+Your AI doesn't need to know where files live. It calls `search_sfx("whoosh")`,
+then `download_sfx(id)` and gets a local path to drop into ffmpeg/editing.
+Files live in a **private GitHub repo** (`sfx/<category>/<id>.<ext>` + `catalog.json`);
+this code sits on top of it. One shared core (`sfx_core.py`) powers both servers.
+
+```
+Desktop\SFX + b-audio-library ──build_catalog.py --copy──▶ catalog.json + sfx/ ──git push──▶ GitHub (private)
+                                                                                                   │
+OpenCode/Claude ──MCP (stdio)──▶ mcp_server.py ┐                                                    │ other machines
+Any app/script  ──HTTP────────▶ api.py ────────┴──▶ sfx_core.py ──search──▶ catalog.json            │
+                                                     └─download─▶ local file, else GitHub raw/API ──┘
+```
+
+**MCP vs API:** MCP = tools your *agent* calls natively (best for OpenCode/Claude in your editing workflow).
+API = `GET /sfx?q=...` any script/app can call. You get both; they share 100% of the logic.
+
+## Setup (this machine, already done except push)
+
+```powershell
+cd C:\Users\SSD\sfx-mcp
+pip install -r requirements.txt          # mcp, fastapi, uvicorn (already present here)
+python scripts/build_catalog.py --copy   # scans sources, de-dupes by sha256, hardlinks into sfx/, writes catalog.json
+python scripts/build_catalog.py --copy --probe   # optional: add durations (slow, ~1800 ffprobe runs)
+```
+
+Sources are configured at the top of `scripts/build_catalog.py`: `Desktop\SFX`
+(947 files, incl. UR.FASTEDITOR packs) + `b-audio-library\audio` (Kenney/RubberDuck/etc.).
+Add more anytime: drop files in a source folder → re-run the builder → commit.
+
+## Publish to GitHub (private)
+
+GitHub CLI isn't installed on this machine yet:
+
+```powershell
+winget install --id GitHub.cli
+gh auth login
+cd C:\Users\SSD\sfx-mcp
+git init -b main
+git add -A
+git commit -m "SFX library + MCP/API"
+gh repo create sfx-library --private --source=. --remote=origin --push
+```
+
+Or without `gh`: create a private repo `sfx-library` on github.com, then
+`git remote add origin https://github.com/<you>/sfx-library.git && git push -u origin main`.
+
+> ⚠️ License: the UR.FASTEDITOR / downloaded packs are **not** yours to redistribute.
+> Keep the repo **private** (as planned). Only publish publicly the packs whose
+> license allows it (Kenney/RubberDuck CC0). GitHub limits: file ≤100 MB (builder skips bigger),
+> repo ideally <1 GB (this one is ~900 MB unique — it'll push, just slowly; use Git LFS if it grows).
+
+## Use from OpenCode (MCP)
+
+Add to `~/.config/opencode/opencode.jsonc`:
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "sfx": {
+      "type": "local",
+      "command": ["python", "C:\\Users\\SSD\\sfx-mcp\\mcp_server.py"],
+      "environment": {
+        "SFX_SOURCE_ROOTS": "C:\\Users\\SSD\\Desktop\\SFX",
+        "SFX_CACHE_DIR": "C:\\Users\\SSD\\.cache\\sfx-mcp"
+      }
+    }
+  }
+}
+```
+
+Tools: `search_sfx(query, category, limit)`, `list_categories()`,
+`get_sfx_info(id)`, `download_sfx(id, dest_dir)` → returns `local_path`.
+On another machine: clone `sfx-library`, set env instead of source roots —
+`SFX_GITHUB_OWNER`, `SFX_GITHUB_REPO=sfx-library`, `SFX_GITHUB_TOKEN` (fine-grained, Contents:read).
+Downloads then come from GitHub into `~/.cache/sfx-mcp` on first use.
+
+## Use the HTTP API
+
+```powershell
+uvicorn api:app --host 127.0.0.1 --port 8765
+curl "http://127.0.0.1:8765/sfx?q=whoosh&limit=5"
+curl -o whoosh.mp3 "http://127.0.0.1:8765/sfx/<id>/download"
+```
+
+Endpoints: `GET /health` · `GET /categories` · `GET /sfx?q=&category=&limit=` ·
+`GET /sfx/{id}` · `GET /sfx/{id}/download`. To expose beyond localhost, put it
+behind a tunnel/host (Render/Fly/VPS) + add auth — don't expose the bare port publicly.
+
+## Add new SFX later
+
+```powershell
+# 1. copy files into Desktop\SFX (or pass --source "D:\NewPack:CC0")
+python scripts/build_catalog.py --copy
+git add -A; git commit -m "add <pack>"; git push
+# other machines: git pull — catalog + files update together, MCP picks them up on restart
+```
+
+## Verify
+
+```powershell
+pip install pytest httpx
+python -m pytest tests -q
+```
