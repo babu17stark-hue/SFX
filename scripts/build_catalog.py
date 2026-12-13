@@ -40,7 +40,7 @@ KEYWORDS: dict[str, list[str]] = {
     "ui-click": ["click", "tap", "ding", "bell", "pop", "button", "interface", "zap", "electric"],
     "impact": ["hit", "impact", "thud", "thump", "boom", "crash", "slam", "punch", "metal_hit", "wood_hit", "drum", "explosion", "gong", "cannon", "heartbeat", "heart beat"],
     "cartoon": ["boing", "bounce", "squeak", "slide-whistle", "whistle", "boing", "spring", "cartoon"],
-    "nature-loop": ["rain", "water", "loop", "ambient", "amb", "birds", "crickets", "wind", "fire", "ocean", "waves", "sea", "river", "stream", "waterfall", "beach", "tide", "surf"],
+    "nature-loop": ["rain", "water", "loop", "ambient", "amb", "birds", "crickets", "wind", "fire", "ocean", "waves", "sea", "river", "stream", "waterfall", "beach", "tide", "surf", "drone", "pad", "atmosphere", "ambience"],
     "animals": ["dog", "cat", "horse", "gallop", "trot"],
     "crowd-voice": ["applause", "crowd", "laughter", "laugh", "rimshot", "evil-laugh", "chant", "choir", "whisper"],
     "vehicle": ["car", "engine", "horn", "door"],

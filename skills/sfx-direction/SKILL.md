@@ -15,7 +15,8 @@ motivated exception (see §7).
 This skill is grounded in the actual library in this repo (1,794 files, audited
 2026-12-14) — every `search_sfx` query below was tested and returns hits.
 Library strengths: whoosh 242, swoosh 130, "cinematic" 434, riser 43, meme 82,
-digital 78, glitch 49, paper 44, money 38, water 58, footstep 51, door 66.
+digital 78, glitch 49, paper 44, money 38, water 58, footstep 51, door 66,
+plus ambient/drone beds, ocean/river, war drums, chant — imported 2026-12-14 (§8).
 Known gaps (§8) have listed substitutes — never search a gap term and give up.
 
 ## 1. Workflow (always in this order)
@@ -57,9 +58,9 @@ crossing = mistake.
 | Video type | Feel | USE (search_sfx queries) | AVOID |
 |---|---|---|---|
 | **Mythology / ancient history / epic** (§4) | massive, earthy, sacred, human-small-vs-world-big | `wind ambient`, `thunder storm`, `deep rumble`, `low horn`, `bell`, `footstep`, `gallop horse`, `stones`, `wood hit`, `metal hit`, `sword swish`, `fire`, `crowd applause`, `drip water`, `cave` | digital/electric/zap, glitch, UI clicks, cartoon boing/squeak, glass, sci-fi space, modern whoosh-risers as default |
-| **Cinematic / trailer / reveal** | scale, awe, withheld-then-release | `riser cinematic`, `cinematic boom`, `braam` (1 hit — use sparingly), `deep hit`, `deep whoosh` (via `whoosh`), `drone deep`, `tension`, then **silence** | meme/cartoon sounds, UI clicks, cheerful ding, animal sounds |
+| **Cinematic / trailer / reveal** | scale, awe, withheld-then-release | `riser cinematic`, `cinematic boom impact`, `cinematic woosh rise`, `braam` (1 hit — use sparingly), `deep hit`, `deep whoosh` (via `whoosh`), `drone deep`, `tension`, then **silence** | meme/cartoon sounds, UI clicks, cheerful ding, animal sounds |
 | **Comedy / meme / Shorts** | timing is everything; sound = punchline punctuation | `meme funny`, `bonk`, `boing cartoon`, `pop comical`, `record scratch`, `rimshot`, `fail`, `squeak toy`, `ding` (via `bell`/success) | stacking 3 joke sounds on one beat; epic booms on small jokes (unless the *gap* is the joke) |
-| **Horror / thriller / mystery** | dread from emptiness + one wrong sound | `tension`, `clock ticking tension`, `drone deep`, `horror scream`, `wind ambient`, `door creak`, `cave`, `rumble deep`, sudden `cinematic boom` (soft) | busy whooshes, musical-comedy pops, anything cute |
+| **Horror / thriller / mystery** | dread from emptiness + one wrong sound | `tension drone`, `ominous`, `suspense orchestral`, `entering the dungeon`, `horror drone`, `tension`, `clock ticking tension`, `drone deep`, `horror scream`, `wind ambient`, `door creak`, `cave`, `rumble deep`, sudden `cinematic boom` (soft). Curiosity beats: `wind chimes`, `ethereal`, `mystery house`, `echoes from the past` (the word "curiosity" itself matches nothing) | busy whooshes, musical-comedy pops, anything cute |
 | **Vox-style documentary explainer** (incl. stickman history) | crisp, curious, paper-and-maps tactility; SFX underline, never compete with VO | `paper stationery`, `whoosh` (short, low), `pop comical` (UI pop-ins), `click`, `typing keyboard`, `money` (finance bits), `camera shutter` (evidence/photo beats), `notification` | trailer braams/risers on every chapter; loud beds under narration |
 | **Finance / business explainer** | calm authority, numbers feel tangible | `money`, `coin`, `paper stationery`, `digital click`, `success`, soft `whoosh` | horror drones, cartoon boings, explosions for "growth" |
 | **Nature / travel / wildlife** | place sells the video; let the world be loud, VO ducks | `birds nature`, `rain ambient`, `wind ambient`, `water splash`, `wave splash`, `fire`, `thunder storm` | studio-clean digital transitions over landscapes |
@@ -139,13 +140,20 @@ cosmos, or an obvious joke freeze-frame) — otherwise delete the cue.
 
 ## 8. Library gaps & substitutes (updated 2026-12-14: lotsofsounds import)
 
-On 2026-12-14, 38 CC0 gap-fillers were imported from the Lots of Sounds free
+On 2026-12-14, 79 CC0 files were imported from the Lots of Sounds free
 sample API (`imports/lotsofsounds-cc0/`, provenance in `provenance.json`,
-source name `lotsofsounds-cc0`): **ocean waves ×8, river/stream/waterfall ×3,
-war/tribal drums ×6, chant/choir ×4, heartbeat ×3, whisper ×3, gong ×3,
-explosion ×5, electric ×3**. Search them directly now (`ocean`, `war drums`,
-`chant`, `heartbeat`, `gong`, `explosion`, `whisper`) — filenames carry the
-`fs-<id> - ` provenance prefix and catalog tags include the API tags.
+source name `lotsofsounds-cc0`) in two batches:
+batch 1 (38) — **ocean ×8, river ×3, war/tribal drums ×6, chant/choir ×4,
+heartbeat ×3, whisper ×3, gong ×3, explosion ×5, electric ×3**;
+batch 2 (41) — **ambient ×13** (forest/night/cave/rain/wind/thunder beds),
+**thriller/mystery drones+ cues ×11, cinematic-myth ×4** (temple drone,
+orchestral/epic toms, echoes-from-the-past choir — note: the API returns
+*nothing* for literal `mythology epic`/`ancient ceremony` queries, so myth
+coverage is built from these + the earth palette in §4), **trailer ×6**
+(boom impact, rise, woosh stinger), **curiosity ×3, tension-build ×4**.
+Search them directly now (`ocean`, `war drums`, `chant`, `tension drone`,
+`cave ambience`, `cinematic boom impact`) — filenames carry the `fs-<id> - `
+provenance prefix and catalog tags include the API tags.
 
 Still missing (use substitute): **ancient (as a term), thud, dust = 0.**
 

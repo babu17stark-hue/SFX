@@ -27,9 +27,10 @@ python scripts/build_catalog.py --copy --probe   # optional: add durations (slow
 
 Sources are configured at the top of `scripts/build_catalog.py`: `Desktop\SFX`
 (947 files, incl. UR.FASTEDITOR packs) + `b-audio-library\audio` (Kenney/RubberDuck/etc.)
-+ `imports/lotsofsounds-cc0/` (38 CC0 gap-fillers imported 2026-12-14 from the Lots of
++ `imports/lotsofsounds-cc0/` (79 CC0 files imported 2026-12-14 from the Lots of
 Sounds free sample API — ocean/river, war drums, chant, heartbeat, whisper, gong,
-explosion, electric; provenance + per-file tags in `imports/lotsofsounds-cc0/provenance.json`).
+explosion, electric, ambient beds, thriller/mystery drones, cinematic trailer hits,
+curiosity/tension builders; provenance + per-file tags in `imports/lotsofsounds-cc0/provenance.json`).
 Add more anytime: drop files in a source folder → re-run the builder → commit.
 
 ## Publish to GitHub (private)
