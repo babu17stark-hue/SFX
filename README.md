@@ -2,11 +2,11 @@
 
 Your AI doesn't need to know where files live. It calls `search_sfx("whoosh")`,
 then `download_sfx(id)` and gets a local path to drop into ffmpeg/editing.
-Files live in a **private GitHub repo** (`sfx/<category>/<id>.<ext>` + `catalog.json`);
+Files live in a **public GitHub repo** (`sfx/<category>/<id>.<ext>` + `catalog.json`);
 this code sits on top of it. One shared core (`sfx_core.py`) powers both servers.
 
 ```
-Desktop\SFX + b-audio-library ──build_catalog.py --copy──▶ catalog.json + sfx/ ──git push──▶ GitHub (private)
+Desktop\SFX + b-audio-library ──build_catalog.py --copy──▶ catalog.json + sfx/ ──git push──▶ GitHub (public)
                                                                                                    │
 OpenCode/Claude ──MCP (stdio)──▶ mcp_server.py ┐                                                    │ other machines
 Any app/script  ──HTTP────────▶ api.py ────────┴──▶ sfx_core.py ──search──▶ catalog.json            │
@@ -33,14 +33,24 @@ explosion, electric, ambient beds, thriller/mystery drones, cinematic trailer hi
 curiosity/tension builders; provenance + per-file tags in `imports/lotsofsounds-cc0/provenance.json`).
 Add more anytime: drop files in a source folder → re-run the builder → commit.
 
-## Publish to GitHub (private)
+## Download (no install, works 24/7 from GitHub)
 
-Already pushed to **https://github.com/babu17stark-hue/SFX** (private, branch `main`, commit `844a13b`).
+Anyone can grab files without the owner's machine being on:
+`git clone https://github.com/babu17stark-hue/SFX.git`, or Code → Download ZIP on the
+repo page, or individual raw files, e.g.
+`https://raw.githubusercontent.com/babu17stark-hue/SFX/main/catalog.json`.
+To *run* the MCP/API, clone + `pip install -r requirements.txt` + configure your
+client (below) — that runs on your machine, not on GitHub.
+
+## Publish to GitHub
+
+Repo: **https://github.com/babu17stark-hue/SFX** (public, branch `main`).
 To publish updates: `git add -A; git commit -m "..."; git push` from this folder.
 
 > ⚠️ License: the UR.FASTEDITOR / downloaded packs are **not** yours to redistribute.
-> Keep the repo **private** (as planned). Only publish publicly the packs whose
-> license allows it (Kenney/RubberDuck CC0). GitHub limits: file ≤100 MB (builder skips bigger),
+> ⚠️ This repo is **public**, so treat license notes seriously: only reuse/redistribute
+> packs whose license allows it (Kenney/RubberDuck/Lots-of-Sounds CC0 — see per-file
+> `license_note` in `catalog.json`). GitHub limits: file ≤100 MB (builder skips bigger),
 > repo ideally <1 GB (this one is ~900 MB unique — it'll push, just slowly; use Git LFS if it grows).
 
 ## Use from OpenCode (MCP)
