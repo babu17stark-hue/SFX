@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SFX Library — pull a single sound</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 0; background: #0d1117; color: #e6edf3; }
+  header { padding: 28px 20px 8px; max-width: 880px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 26px; }
+  p.sub { margin: 0; color: #9aa7b4; }
+  main { max-width: 880px; margin: 0 auto; padding: 16px 20px 48px; }
+  .controls { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0; }
+  input[type=search], select { background: #161b22; color: #e6edf3; border: 1px solid #30363d; border-radius: 8px; padding: 10px 12px; font-size: 15px; }
+  input[type=search] { flex: 1 1 260px; }
+  #count { color: #9aa7b4; margin: 8px 2px 14px; }
+  .row { display: flex; align-items: center; gap: 10px; background: #161b22; border: 1px solid #21262d; border-radius: 10px; padding: 10px 14px; margin-bottom: 8px; }
+  .row .meta { flex: 1; min-width: 0; }
+  .row .name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .row .detail { color: #9aa7b4; font-size: 13px; margin-top: 2px; }
+  a.dl, button.copy { background: #238636; color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; font-size: 14px; cursor: pointer; text-decoration: none; white-space: nowrap; }
+  button.copy { background: #21262d; color: #e6edf3; border: 1px solid #30363d; }
+  a.dl:hover { background: #2ea043; }
+  .warn { color: #d29922; font-size: 12px; }
+  footer { color: #768390; font-size: 13px; margin-top: 28px; }
+  code { background: #161b22; padding: 1px 5px; border-radius: 5px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎧 SFX Library</h1>
+  <p class="sub">Search, then pull <strong>one</strong> sound only — no need to download the whole library.
+  Repo: <a href="https://github.com/babu17stark-hue/SFX" style="color:#58a6ff">github.com/babu17stark-hue/SFX</a></p>
+</header>
+<main>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search sounds… e.g. whoosh, ocean, war drums, tension drone" autofocus>
+    <select id="cat"><option value="">All categories</option></select>
+    <select id="src">
+      <option value="">All sources</option>
+      <option value="lotsofsounds-cc0">CC0 imports (Lots of Sounds)</option>
+      <option value="b-audio-library">b-audio-library (Kenney etc.)</option>
+      <option value="desktop-sfx">desktop-sfx packs</option>
+    </select>
+  </div>
+  <div id="count">Loading catalog…</div>
+  <div id="results"></div>
+  <footer>
+    Each download fetches a single file from GitHub raw storage — your PC stays off, nothing else is downloaded.
+    For bulk use, clone the repo instead. License notes are in <code>catalog.json</code> per file
+    (<span class="warn">⚠ desktop-sfx packs: license unknown — check before redistributing</span>).
+  </footer>
+</main>
+<script>
+const RAW = "https://raw.githubusercontent.com/babu17stark-hue/SFX/main/";
+const CATALOG_URLS = ["catalog.json", RAW + "catalog.json"];
+let CATALOG = [];
+
+const $ = id => document.getElementById(id);
+const fmtSize = n => n >= 1e6 ? (n/1e6).toFixed(1) + " MB" : Math.round(n/1e3) + " KB";
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+async function load() {
+  for (const url of CATALOG_URLS) {
+    try {
+      const r = await fetch(url);
+      if (!r.ok) continue;
+      CATALOG = (await r.json()).sfx || [];
+      break;
+    } catch (e) { /* try next */ }
+  }
+  if (!CATALOG.length) { $("count").textContent = "Could not load catalog.json — check connection, or browse the repo on GitHub."; return; }
+  const cats = [...new Set(CATALOG.map(e => e.category))].sort();
+  $("cat").innerHTML = '<option value="">All categories</option>' + cats.map(c => `<option>${esc(c)}</option>`).join("");
+  render();
+}
+
+function matches(e, toks) {
+  const hay = (e.id + " " + e.filename + " " + e.category + " " + (e.tags || []).join(" ")).toLowerCase();
+  return toks.every(t => hay.includes(t));
+}
+
+function render() {
+  const q = $("q").value.trim().toLowerCase();
+  const toks = q ? q.split(/[^a-z0-9]+/).filter(Boolean) : [];
+  const cat = $("cat").value, src = $("src").value;
+  let hits = CATALOG.filter(e =>
+    (!cat || e.category === cat) && (!src || e.source === src) && (!toks.length || matches(e, toks)));
+  const total = hits.length;
+  hits = hits.slice(0, 100);
+  $("count").textContent = total
+    ? `${total} sound${total === 1 ? "" : "s"} found` + (total > hits.length ? ` — showing first ${hits.length}, refine your search` : "")
+    : "No sounds match — try a shorter word (e.g. “whoosh”, “ocean”, “drone”).";
+  $("results").innerHTML = hits.map(e => {
+    const url = RAW + e.repo_path.split("/").map(encodeURIComponent).join("/");
+    const curl = `curl -L -o ${JSON.stringify(e.filename)} ${JSON.stringify(url)}`;
+    const warn = e.source === "desktop-sfx" ? ' <span class="warn" title="License unknown — check catalog.json license_note">⚠ license?</span>' : "";
+    return `<div class="row">
+      <div class="meta">
+        <div class="name">${esc(e.filename)}${warn}</div>
+        <div class="detail">${esc(e.category)} · ${esc(e.source)} · ${fmtSize(e.size_bytes)} · ${esc((e.tags||[]).slice(0,5).join(", "))}</div>
+      </div>
+      <button class="copy" data-curl="${esc(curl)}" title="Copy curl command for this one file">Copy curl</button>
+      <a class="dl" href="${esc(url)}" target="_blank" rel="noopener">⬇ This file only</a>
+    </div>`;
+  }).join("");
+}
+
+$("q").addEventListener("input", render);
+$("cat").addEventListener("change", render);
+$("src").addEventListener("change", render);
+$("results").addEventListener("click", ev => {
+  const b = ev.target.closest("button.copy");
+  if (!b) return;
+  navigator.clipboard?.writeText(b.dataset.curl).then(() => { b.textContent = "Copied!"; setTimeout(() => b.textContent = "Copy curl", 1200); });
+});
+load();
+</script>
+</body>
+</html>

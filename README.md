@@ -39,6 +39,13 @@ Anyone can grab files without the owner's machine being on:
 `git clone https://github.com/babu17stark-hue/SFX.git`, or Code → Download ZIP on the
 repo page, or individual raw files, e.g.
 `https://raw.githubusercontent.com/babu17stark-hue/SFX/main/catalog.json`.
+
+**Pull just one file (no clone):** use the search page at
+<https://babu17stark-hue.github.io/SFX/> (`site/index.html`, deployed by
+`.github/workflows/pages.yml`) — search the catalog, then click **This file only**
+(or copy its one-file `curl` command). Each click downloads a single file from
+GitHub raw storage. (Owner: enable once under Settings → Pages → Source:
+*GitHub Actions*, then run the workflow.)
 To *run* the MCP/API, clone + `pip install -r requirements.txt` + configure your
 client (below) — that runs on your machine, not on GitHub.
 
